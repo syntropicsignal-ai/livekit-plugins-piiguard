@@ -1,0 +1,10 @@
+# Weekly grouped PRs that move the SHA-pinned actions to their newest releases.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
