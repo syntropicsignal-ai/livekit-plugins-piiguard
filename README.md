@@ -108,6 +108,7 @@ def my_strategy(text, entities):
     # ... transform text using entities ...
     return new_text
 
+
 r = Redactor(strategy=my_strategy)
 ```
 
